@@ -9,7 +9,7 @@ The playbook lives in the rcl-sdlc-playbook skill. This file keeps only this pro
 - Stage input: intent/v1/intent.md (Accepted), design-inputs/
 - Stage artifact: intent/v1/spec.md (not started), plus a design canvas
 - Gate: Rick signs off spec.md and resolves each flagged concern
-- Repo: github.com/rallen7425/Rocky-Coast-Guides, repurposed for this project at the Plan gate (Rick, 2026-12-15). The Summer Village Life prototype that lived here is tagged `summer-village-life-final` and kept under archive/summer-village-life/. Its live deploy source is the Rocky-Coast-Labs monorepo (apps/summer-village) since 2026-08-23. Database migrations for this project go in Rocky-Coast-Labs (studio convention). Visibility: public today; the playbook default is private (Rick's call).
+- Repo: github.com/rallen7425/Rocky-Coast-Guides, repurposed for this project at the Plan gate (Rick, 2026-12-15). The Summer Village Life prototype that lived here is kept under archive/summer-village-life/; its last state before the move is commit `ef877b1` (a tag, `summer-village-life-final`, was made but could not be pushed from Claude's session; Rick can push it). Its live deploy source is the Rocky-Coast-Labs monorepo (apps/summer-village) since 2026-08-23. Database migrations for this project go in Rocky-Coast-Labs (studio convention). Visibility: public today; the playbook default is private (Rick's call).
 - Also kept in: claude.ai Project "Rocky Coast Travel Planner"
 
 ## Intent v1 in brief (accepted 2026-12-15)

@@ -8,4 +8,4 @@ An independent guide to the Maine coast that helps travelers decide where to go,
 - [research/](research/): Frame and Plan-prep research
 - [design-inputs/](design-inputs/): inputs parked for the Design stage
 - [CASE-STUDY-LOG.md](CASE-STUDY-LOG.md): running log for the end-of-project case study
-- [archive/summer-village-life/](archive/summer-village-life/): the earlier Summer Village Life prototype that used this repo (tag `summer-village-life-final`)
+- [archive/summer-village-life/](archive/summer-village-life/): the earlier Summer Village Life prototype that used this repo (its last state before the move is commit `ef877b1`)
